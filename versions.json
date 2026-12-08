@@ -1,0 +1,7 @@
+{
+  "com.liveapplications.embeddedtoolkit": {
+    "minVersion": "1.0.0",
+    "latestVersion": "1.0.0",
+    "message": "A new version of Embedded Toolkit is available. Please update to continue."
+  }
+}
